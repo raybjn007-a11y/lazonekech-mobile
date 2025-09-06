@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Zone Kech - Cyber Gaming Marrakech</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --violet-nuit: #171431;
+  --bleu: #4c6ef5;
+  --violet: #9b5de5;
+  --neon: #25D366;
+  --blanc: #fff;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: var(--violet-nuit);
+  color: var(--blanc);
+  overflow-x: hidden;
+}
+
+/* NAVBAR MOBILE */
+nav {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  background: #111;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  z-index: 1000;
+}
+nav img {
+  width: 140px;
+}
+nav .menu {
+  display: none;
+  flex-direction: column;
+  gap: 15px;
+  position: absolute;
+  top: 60px; left: 0;
+  width: 100%;
+  background: #111;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+}
+nav .menu a, #darkModeBtn {
+  color: var(--blanc);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+nav .menu a:hover {
+  color: var(--neon);
+  text-shadow: 0 0 10px var(--neon);
+}
+.burger {
+  font-size: 28px;
+  cursor: pointer;
+  color: var(--blanc);
+}
+
+/* MAIN CONTENT */
+main {
+  margin-top: 80px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 60px 20px 40px;
+  background: linear-gradient(135deg, var(--violet), var(--bleu));
+}
+header h1 {
+  font-size: 2em;
+  color: var(--blanc);
+  text-shadow: 0 0 10px var(--violet),0 0 20px var(--bleu);
+  animation: neon 1.5s ease-in-out infinite alternate;
+}
+header p {
+  font-size: 1em;
+  margin-top: 10px;
+}
+
+/* Neon effect */
+@keyframes neon {
+  0% { text-shadow:0 0 5px #9b5de5,0 0 10px #4c6ef5; }
+  50% { text-shadow:0 0 20px #9b5de5,0 0 30px #4c6ef5; }
+  100% { text-shadow:0 0 5px #9b5de5,0 0 10px #4c6ef5; }
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 15px;
+  margin: 15px;
+  text-align: center;
+  border-radius: 12px;
+  background: rgba(26,26,26,0.85);
+  box-shadow: 0 0 15px rgba(76,110,245,0.5);
+}
+section h2 { font-size: 1.6em; margin-bottom: 20px; }
+
+/* SERVICES */
+.services { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; }
+.service {
+  background: linear-gradient(135deg, var(--violet), var(--bleu));
+  border-radius: 10px;
+  padding: 20px;
+  width: 45%;
+  font-size: 0.9em;
+  box-shadow: 0 0 10px rgba(155,93,229,0.5);
+}
+
+/* GALERIE */
+.gallery-container { overflow-x: auto; display: flex; gap: 10px; }
+.gallery img { width: 80%; max-width: 250px; border-radius: 12px; }
+
+/* TARIFS */
+.tarif { font-size: 1.2em; margin: 15px 0; }
+.btn-whatsapp {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 18px;
+  background: var(--neon);
+  color: var(--blanc);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* COMPTEURS */
+.counters { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
+.counter { font-size: 1.4em; }
+
+/* WHATSAPP FLOAT */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px; right: 20px;
+  width: 55px; height: 55px;
+  background: var(--neon);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 12px var(--neon);
+}
+.whatsapp-float img { width: 30px; }
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  background: #111;
+  margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<!-- NAV MOBILE -->
+<nav>
+  <img src="logo.png" alt="Logo">
+  <div class="burger" onclick="toggleMenu()">☰</div>
+  <div class="menu" id="menu">
+    <a href="#services">Services</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#contact">Contact</a>
+    <a href="#localisations">Localisations</a>
+    <button id="darkModeBtn">🌓</button>
+  </div>
+</nav>
+
+<main>
+<header>
+  <h1>La Zone Kech</h1>
+  <p>Your Zone. Your Game. Your Victory.</p>
+</header>
+
+<section id="services">
+  <h2>🎮 Nos Services</h2>
+  <div class="services">
+    <div class="service">💻 PC Gaming</div>
+    <div class="service">🎮 PS5</div>
+    <div class="service">🏎️ Simulateur G29</div>
+  </div>
+</section>
+
+<section id="galerie">
+  <h2>📸 Galerie</h2>
+  <div class="gallery-container">
+    <img src="pc.png" alt="PC Gaming">
+    <img src="ps5.png" alt="PS5">
+    <img src="g29.png" alt="Simulateur">
+  </div>
+</section>
+
+<section id="tarifs">
+  <h2>💰 Nos Tarifs</h2>
+  <p class="tarif">15 DHS / heure</p>
+  <a class="btn-whatsapp" href="https://wa.me/212638855872" target="_blank">📲 Réserver sur WhatsApp</a>
+  <div class="counters">
+    <div class="counter" data-target="500">500</div>
+    <div class="counter" data-target="100">100</div>
+    <div class="counter" data-target="20">20</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>📍 Contact</h2>
+  <p>📞 +212 5 24 30 53 91</p>
+  <p>💬 WhatsApp: +212 6 38 85 58 72</p>
+</section>
+
+<section id="localisations">
+  <h2>📌 Nos Localisations</h2>
+  <p>Bd Allal Al Fassi & Doha</p>
+</section>
+
+<section id="reseaux">
+  <h2>📱 Suivez-nous</h2>
+  <a href="https://www.instagram.com/lazone_kech/" target="_blank">Instagram</a> | 
+  <a href="https://www.tiktok.com/@lazone_kech" target="_blank">TikTok</a>
+</section>
+
+<footer>
+  © 2025 La Zone Kech - Cyber Gaming Marrakech
+</footer>
+
+<a href="https://wa.me/212638855872" target="_blank" class="whatsapp-float">
+  <img src="whatsapp.png" alt="WhatsApp">
+</a>
+
+<script>
+function toggleMenu(){
+  document.getElementById('menu').classList.toggle('active');
+  const menu = document.getElementById('menu');
+  if(menu.style.display === "flex"){
+    menu.style.display = "none";
+  } else {
+    menu.style.display = "flex";
+  }
+}
+
+// DARK MODE
+const darkBtn=document.getElementById('darkModeBtn');
+darkBtn.addEventListener('click',()=>{ document.body.classList.toggle('dark'); });
+</script>
+
+</body>
+</html>
